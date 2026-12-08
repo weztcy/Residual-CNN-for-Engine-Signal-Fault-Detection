@@ -1,0 +1,39 @@
+{
+  "charts": [
+    {
+      "file": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/visualizations/jumlah-per-kelas.png",
+      "width_px": 1648,
+      "height_px": 1041,
+      "dpi": 200,
+      "method": "matplotlib.pyplot.savefig"
+    },
+    {
+      "file": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/visualizations/contoh-gelombang.png",
+      "width_px": 2126,
+      "height_px": 1307,
+      "dpi": 200,
+      "method": "matplotlib.pyplot.savefig"
+    },
+    {
+      "file": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/visualizations/kurva-training.png",
+      "width_px": 2320,
+      "height_px": 1061,
+      "dpi": 200,
+      "method": "matplotlib.pyplot.savefig"
+    },
+    {
+      "file": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/visualizations/confusion-matrix.png",
+      "width_px": 2040,
+      "height_px": 1289,
+      "dpi": 200,
+      "method": "matplotlib.pyplot.savefig"
+    },
+    {
+      "file": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/visualizations/ketahanan-jitter.png",
+      "width_px": 1811,
+      "height_px": 1102,
+      "dpi": 200,
+      "method": "matplotlib.pyplot.savefig"
+    }
+  ]
+}

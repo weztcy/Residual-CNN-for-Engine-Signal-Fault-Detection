@@ -1,0 +1,16 @@
+{
+  "FordA_TRAIN.ts.txt": {
+    "path": "dataset/FordA_TRAIN.ts.txt",
+    "size_bytes": 20093553,
+    "expected_sha256": "f7693d8982d4088613d053e9205121867cb380ad2d0684100c06fad9b6459f5c",
+    "actual_sha256": "f7693d8982d4088613d053e9205121867cb380ad2d0684100c06fad9b6459f5c",
+    "verified": true
+  },
+  "FordA_TEST.ts.txt": {
+    "path": "dataset/FordA_TEST.ts.txt",
+    "size_bytes": 7364869,
+    "expected_sha256": "7b63a092ed190cb9a056941377d315cc7c806aad585426a0c04dacec01ecfc71",
+    "actual_sha256": "7b63a092ed190cb9a056941377d315cc7c806aad585426a0c04dacec01ecfc71",
+    "verified": true
+  }
+}

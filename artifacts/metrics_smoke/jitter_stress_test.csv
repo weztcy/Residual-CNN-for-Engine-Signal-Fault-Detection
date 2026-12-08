@@ -1,0 +1,31 @@
+model_key,model_display_name,seed,jitter_sigma,macro_f1,balanced_accuracy,average_precision_pos1
+majority,Majority Baseline,42,0.0,0.3333333333333333,0.5,0.5
+logreg,Logistic Regression (Stats+Spectral),42,0.0,0.883300916921367,0.8833333333333333,0.851336153485612
+residual_cnn,Residual CNN 1D,42,0.0,0.3333333333333333,0.5,0.6958924946762701
+plain_cnn,Plain CNN 1D (No Skip Ablation),42,0.0,0.3333333333333333,0.5,0.8349942786571914
+residual_cnn_jitter,Residual CNN 1D + Train Jitter (sigma=0.05),42,0.0,0.3333333333333333,0.5,0.7304703751214369
+majority,Majority Baseline,42,0.05,0.3333333333333333,0.5,0.5
+logreg,Logistic Regression (Stats+Spectral),42,0.05,0.3993325917686318,0.4,0.459375
+residual_cnn,Residual CNN 1D,42,0.05,0.3333333333333333,0.5,0.705101721795898
+plain_cnn,Plain CNN 1D (No Skip Ablation),42,0.05,0.3333333333333333,0.5,0.8352243223476722
+residual_cnn_jitter,Residual CNN 1D + Train Jitter (sigma=0.05),42,0.05,0.3333333333333333,0.5,0.7309171456498315
+majority,Majority Baseline,42,0.1,0.3333333333333333,0.5,0.5
+logreg,Logistic Regression (Stats+Spectral),42,0.1,0.5661846496106786,0.5666666666666667,0.5380952380952381
+residual_cnn,Residual CNN 1D,42,0.1,0.3333333333333333,0.5,0.7026591207583971
+plain_cnn,Plain CNN 1D (No Skip Ablation),42,0.1,0.3333333333333333,0.5,0.8486965949460291
+residual_cnn_jitter,Residual CNN 1D + Train Jitter (sigma=0.05),42,0.1,0.3333333333333333,0.5,0.7375947208437738
+majority,Majority Baseline,42,0.2,0.3333333333333333,0.5,0.5
+logreg,Logistic Regression (Stats+Spectral),42,0.2,0.4949494949494949,0.5,0.5
+residual_cnn,Residual CNN 1D,42,0.2,0.3333333333333333,0.5,0.7017100071466663
+plain_cnn,Plain CNN 1D (No Skip Ablation),42,0.2,0.3333333333333333,0.5,0.8413712729734535
+residual_cnn_jitter,Residual CNN 1D + Train Jitter (sigma=0.05),42,0.2,0.3333333333333333,0.5,0.7437057941739418
+majority,Majority Baseline,42,0.3,0.3333333333333333,0.5,0.5
+logreg,Logistic Regression (Stats+Spectral),42,0.3,0.43270300333704115,0.43333333333333335,0.4708333333333333
+residual_cnn,Residual CNN 1D,42,0.3,0.3333333333333333,0.5,0.7022156359067636
+plain_cnn,Plain CNN 1D (No Skip Ablation),42,0.3,0.3333333333333333,0.5,0.8466372948625926
+residual_cnn_jitter,Residual CNN 1D + Train Jitter (sigma=0.05),42,0.3,0.3333333333333333,0.5,0.7540093780669711
+majority,Majority Baseline,42,0.5,0.3333333333333333,0.5,0.5
+logreg,Logistic Regression (Stats+Spectral),42,0.5,0.5396419437340154,0.55,0.5285714285714286
+residual_cnn,Residual CNN 1D,42,0.5,0.3333333333333333,0.5,0.7016386901810211
+plain_cnn,Plain CNN 1D (No Skip Ablation),42,0.5,0.3333333333333333,0.5,0.8346193530166061
+residual_cnn_jitter,Residual CNN 1D + Train Jitter (sigma=0.05),42,0.5,0.3333333333333333,0.5,0.7449914895406013

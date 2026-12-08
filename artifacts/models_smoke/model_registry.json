@@ -1,0 +1,103 @@
+{
+  "smoke_mode": true,
+  "device_used": "cuda",
+  "environment": {
+    "timestamp_utc": "2026-12-07T10:39:16.194064+00:00",
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu_count": 16,
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "torch": "2.14.1+cu126",
+      "matplotlib": "3.11.2",
+      "streamlit": "1.68.0",
+      "plotly": "7.2.0"
+    },
+    "cuda_available": true,
+    "cuda_device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cuda_device_count": 1,
+    "cuda_version": "12.6"
+  },
+  "selection_criterion": "Model family selected by highest mean validation macro-F1 across experiment seeds; representative checkpoint chosen by highest validation macro-F1 within the winning family. Test split is never accessed during training or selection.",
+  "family_mean_val_macro_f1": {
+    "residual_cnn": 0.3333333333333333,
+    "plain_cnn": 0.3333333333333333,
+    "residual_cnn_jitter": 0.3333333333333333
+  },
+  "selected_model": {
+    "model_key": "residual_cnn",
+    "model_display_name": "Residual CNN 1D",
+    "seed": 42,
+    "val_macro_f1": 0.3333333333333333,
+    "best_epoch": 1,
+    "epochs_ran": 4,
+    "param_count": 268802,
+    "train_jitter_sigma": 0.0,
+    "duration_sec": 0.8553447999875061,
+    "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models_smoke/residual_cnn_seed42.pt"
+  },
+  "best_model_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models_smoke/best_model.pt",
+  "runs": [
+    {
+      "model_key": "majority",
+      "model_display_name": "Majority Baseline",
+      "seed": 42,
+      "val_macro_f1": 0.3333333333333333,
+      "param_count": 1,
+      "duration_sec": 0.0044855999876745045,
+      "best_epoch": 1,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models_smoke/majority_baseline.pkl"
+    },
+    {
+      "model_key": "logreg",
+      "model_display_name": "Logistic Regression (Stats+Spectral)",
+      "seed": 42,
+      "val_macro_f1": 0.8888888888888888,
+      "best_C": 1.0,
+      "param_count": 39,
+      "duration_sec": 0.09342480002669618,
+      "best_epoch": 1,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models_smoke/logreg_baseline.pkl"
+    },
+    {
+      "model_key": "residual_cnn",
+      "model_display_name": "Residual CNN 1D",
+      "seed": 42,
+      "val_macro_f1": 0.3333333333333333,
+      "best_epoch": 1,
+      "epochs_ran": 4,
+      "param_count": 268802,
+      "train_jitter_sigma": 0.0,
+      "duration_sec": 0.8553447999875061,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models_smoke/residual_cnn_seed42.pt"
+    },
+    {
+      "model_key": "plain_cnn",
+      "model_display_name": "Plain CNN 1D (No Skip Ablation)",
+      "seed": 42,
+      "val_macro_f1": 0.3333333333333333,
+      "best_epoch": 1,
+      "epochs_ran": 4,
+      "param_count": 260162,
+      "train_jitter_sigma": 0.0,
+      "duration_sec": 0.19655059999786317,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models_smoke/plain_cnn_seed42.pt"
+    },
+    {
+      "model_key": "residual_cnn_jitter",
+      "model_display_name": "Residual CNN 1D + Train Jitter (sigma=0.05)",
+      "seed": 42,
+      "val_macro_f1": 0.3333333333333333,
+      "best_epoch": 1,
+      "epochs_ran": 4,
+      "param_count": 268802,
+      "train_jitter_sigma": 0.05,
+      "duration_sec": 0.2538640000275336,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models_smoke/residual_cnn_jitter_seed42.pt"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "input_shape": [
+    1,
+    500
+  ],
+  "input_dtype": "float32",
+  "expected_length": 500,
+  "preprocessing": {
+    "train_mean": -2.4309346202677773e-10,
+    "train_std": 0.9989995360374451,
+    "series_length": 500
+  },
+  "class_mapping": {
+    "0": "No Symptom (-1)",
+    "1": "Symptom Detected (1)"
+  },
+  "raw_label_to_id": {
+    "-1": 0,
+    "1": 1
+  },
+  "id_to_raw_label": {
+    "0": -1,
+    "1": 1
+  },
+  "outputs": {
+    "pred_class_id": "int in {0, 1}",
+    "pred_raw_label": "int in {-1, 1}",
+    "pred_class_name": "string",
+    "prob_class_neg1": "float in [0, 1]",
+    "prob_class_pos1": "float in [0, 1]",
+    "confidence": "max(prob_class_neg1, prob_class_pos1)"
+  }
+}

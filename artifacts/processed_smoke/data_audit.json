@@ -1,0 +1,79 @@
+{
+  "smoke_mode": true,
+  "unit_of_observation": "Single fixed-length engine noise measurement sequence (500 ordered numeric samples, no sampling rate provided).",
+  "target_definition": "Binary classification of engine symptom existence: raw label -1 -> class_id 0 (No Symptom), raw label 1 -> class_id 1 (Symptom Detected).",
+  "primary_metric": "macro-F1",
+  "secondary_metrics": [
+    "balanced_accuracy",
+    "per_class_precision",
+    "per_class_recall",
+    "average_precision_class_1",
+    "confusion_matrix"
+  ],
+  "usage_constraints": [
+    "Sample index 0..499 represents discrete measurement order, NOT seconds (no sampling rate metadata).",
+    "Do not convert signals to audio, spectrograms, or 2D images.",
+    "Official test split is locked strictly for final evaluation and stress-testing; all model tuning uses internal validation only."
+  ],
+  "counts_pipeline": {
+    "raw_train_loaded": 120,
+    "raw_test_loaded": 60,
+    "train_removed_test_overlap": 0,
+    "train_after_overlap_removal": 120,
+    "train_split_final": 102,
+    "val_split_final": 18,
+    "test_split_final": 60
+  },
+  "duplicates_and_conflicts": {
+    "train": {
+      "total_rows": 120,
+      "unique_waveforms": 120,
+      "duplicate_extra_rows": 0,
+      "duplicate_groups": 0,
+      "conflicting_label_groups": 0,
+      "conflicting_details": {}
+    },
+    "test": {
+      "total_rows": 60,
+      "unique_waveforms": 60,
+      "duplicate_extra_rows": 0,
+      "duplicate_groups": 0,
+      "conflicting_label_groups": 0,
+      "conflicting_details": {}
+    },
+    "train_test_exact_overlap_count": 0
+  },
+  "leakage_verification": {
+    "train_val_hash_overlap": 0,
+    "train_test_hash_overlap": 0,
+    "val_test_hash_overlap": 0
+  },
+  "split_protocol": {
+    "val_fraction_target": 0.15,
+    "val_fraction_actual": 0.15,
+    "split_seed": 42,
+    "stratified": true,
+    "grouped_by_waveform_hash": true
+  },
+  "environment": {
+    "timestamp_utc": "2026-12-07T10:39:11.185604+00:00",
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu_count": 16,
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "torch": "2.14.1+cu126",
+      "matplotlib": "3.11.2",
+      "streamlit": "1.68.0",
+      "plotly": "7.2.0"
+    },
+    "cuda_available": true,
+    "cuda_device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cuda_device_count": 1,
+    "cuda_version": "12.6"
+  }
+}

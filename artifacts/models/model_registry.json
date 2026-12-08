@@ -1,0 +1,175 @@
+{
+  "smoke_mode": false,
+  "device_used": "cuda",
+  "environment": {
+    "timestamp_utc": "2026-12-07T10:33:12.495346+00:00",
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu_count": 16,
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "torch": "2.14.1+cu126",
+      "matplotlib": "3.11.2",
+      "streamlit": "1.68.0",
+      "plotly": "7.2.0"
+    },
+    "cuda_available": true,
+    "cuda_device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cuda_device_count": 1,
+    "cuda_version": "12.6"
+  },
+  "selection_criterion": "Model family selected by highest mean validation macro-F1 across experiment seeds; representative checkpoint chosen by highest validation macro-F1 within the winning family. Test split is never accessed during training or selection.",
+  "family_mean_val_macro_f1": {
+    "residual_cnn": 0.942621757335644,
+    "plain_cnn": 0.94267694034796,
+    "residual_cnn_jitter": 0.9451421873684224
+  },
+  "selected_model": {
+    "model_key": "residual_cnn_jitter",
+    "model_display_name": "Residual CNN 1D + Train Jitter (sigma=0.05)",
+    "seed": 101,
+    "val_macro_f1": 0.9463948311619976,
+    "best_epoch": 7,
+    "epochs_ran": 19,
+    "param_count": 268802,
+    "train_jitter_sigma": 0.05,
+    "duration_sec": 17.87780680001015,
+    "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/residual_cnn_jitter_seed101.pt"
+  },
+  "best_model_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/best_model.pt",
+  "runs": [
+    {
+      "model_key": "majority",
+      "model_display_name": "Majority Baseline",
+      "seed": 42,
+      "val_macro_f1": 0.33863080684596575,
+      "param_count": 1,
+      "duration_sec": 0.02456639998126775,
+      "best_epoch": 1,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/majority_baseline.pkl"
+    },
+    {
+      "model_key": "logreg",
+      "model_display_name": "Logistic Regression (Stats+Spectral)",
+      "seed": 42,
+      "val_macro_f1": 0.8557984089231526,
+      "best_C": 0.1,
+      "param_count": 39,
+      "duration_sec": 0.8403300999780186,
+      "best_epoch": 1,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/logreg_baseline.pkl"
+    },
+    {
+      "model_key": "residual_cnn",
+      "model_display_name": "Residual CNN 1D",
+      "seed": 42,
+      "val_macro_f1": 0.9444634546947714,
+      "best_epoch": 8,
+      "epochs_ran": 20,
+      "param_count": 268802,
+      "train_jitter_sigma": 0.0,
+      "duration_sec": 19.2625547000207,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/residual_cnn_seed42.pt"
+    },
+    {
+      "model_key": "residual_cnn",
+      "model_display_name": "Residual CNN 1D",
+      "seed": 101,
+      "val_macro_f1": 0.940816103270977,
+      "best_epoch": 10,
+      "epochs_ran": 22,
+      "param_count": 268802,
+      "train_jitter_sigma": 0.0,
+      "duration_sec": 20.5844043000252,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/residual_cnn_seed101.pt"
+    },
+    {
+      "model_key": "residual_cnn",
+      "model_display_name": "Residual CNN 1D",
+      "seed": 2026,
+      "val_macro_f1": 0.9425857140411837,
+      "best_epoch": 13,
+      "epochs_ran": 25,
+      "param_count": 268802,
+      "train_jitter_sigma": 0.0,
+      "duration_sec": 23.376443399989512,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/residual_cnn_seed2026.pt"
+    },
+    {
+      "model_key": "plain_cnn",
+      "model_display_name": "Plain CNN 1D (No Skip Ablation)",
+      "seed": 42,
+      "val_macro_f1": 0.9426704998000253,
+      "best_epoch": 17,
+      "epochs_ran": 29,
+      "param_count": 260162,
+      "train_jitter_sigma": 0.0,
+      "duration_sec": 23.763558099977672,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/plain_cnn_seed42.pt"
+    },
+    {
+      "model_key": "plain_cnn",
+      "model_display_name": "Plain CNN 1D (No Skip Ablation)",
+      "seed": 101,
+      "val_macro_f1": 0.940845224427314,
+      "best_epoch": 20,
+      "epochs_ran": 32,
+      "param_count": 260162,
+      "train_jitter_sigma": 0.0,
+      "duration_sec": 26.245316400018055,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/plain_cnn_seed101.pt"
+    },
+    {
+      "model_key": "plain_cnn",
+      "model_display_name": "Plain CNN 1D (No Skip Ablation)",
+      "seed": 2026,
+      "val_macro_f1": 0.9445150968165409,
+      "best_epoch": 37,
+      "epochs_ran": 49,
+      "param_count": 260162,
+      "train_jitter_sigma": 0.0,
+      "duration_sec": 40.19857730000513,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/plain_cnn_seed2026.pt"
+    },
+    {
+      "model_key": "residual_cnn_jitter",
+      "model_display_name": "Residual CNN 1D + Train Jitter (sigma=0.05)",
+      "seed": 42,
+      "val_macro_f1": 0.9463361575060628,
+      "best_epoch": 19,
+      "epochs_ran": 31,
+      "param_count": 268802,
+      "train_jitter_sigma": 0.05,
+      "duration_sec": 29.542034100042656,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/residual_cnn_jitter_seed42.pt"
+    },
+    {
+      "model_key": "residual_cnn_jitter",
+      "model_display_name": "Residual CNN 1D + Train Jitter (sigma=0.05)",
+      "seed": 101,
+      "val_macro_f1": 0.9463948311619976,
+      "best_epoch": 7,
+      "epochs_ran": 19,
+      "param_count": 268802,
+      "train_jitter_sigma": 0.05,
+      "duration_sec": 17.87780680001015,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/residual_cnn_jitter_seed101.pt"
+    },
+    {
+      "model_key": "residual_cnn_jitter",
+      "model_display_name": "Residual CNN 1D + Train Jitter (sigma=0.05)",
+      "seed": 2026,
+      "val_macro_f1": 0.9426955734372064,
+      "best_epoch": 12,
+      "epochs_ran": 24,
+      "param_count": 268802,
+      "train_jitter_sigma": 0.05,
+      "duration_sec": 22.58908030000748,
+      "artifact_path": "C:/Users/Dimas/Documents/ML/deep-learning/Residual CNN for Engine Signal Fault Detection/artifacts/models/residual_cnn_jitter_seed2026.pt"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+model_key,model_display_name,split,n_seeds,param_count,support_total,macro_f1_mean,macro_f1_std,balanced_accuracy_mean,balanced_accuracy_std,accuracy_mean,accuracy_std,precision_neg1_mean,precision_neg1_std,recall_neg1_mean,recall_neg1_std,precision_pos1_mean,precision_pos1_std,recall_pos1_mean,recall_pos1_std,average_precision_pos1_mean,average_precision_pos1_std,roc_auc_mean,roc_auc_std
+majority,Majority Baseline,val,1,1,18,0.3333333333333333,0.0,0.5,0.0,0.5,0.0,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,0.0
+majority,Majority Baseline,test,1,1,60,0.3333333333333333,0.0,0.5,0.0,0.5,0.0,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,0.0
+logreg,Logistic Regression (Stats+Spectral),val,1,39,18,0.8888888888888888,0.0,0.8888888888888888,0.0,0.8888888888888888,0.0,0.8888888888888888,0.0,0.8888888888888888,0.0,0.8888888888888888,0.0,0.8888888888888888,0.0,0.9395773979107314,0.0,0.9259259259259259,0.0
+logreg,Logistic Regression (Stats+Spectral),test,1,39,60,0.883300916921367,0.0,0.8833333333333333,0.0,0.8833333333333333,0.0,0.896551724137931,0.0,0.8666666666666667,0.0,0.8709677419354839,0.0,0.9,0.0,0.851336153485612,0.0,0.9144444444444444,0.0
+residual_cnn,Residual CNN 1D,val,1,268802,18,0.3333333333333333,0.0,0.5,0.0,0.5,0.0,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.7148740148740149,0.0,0.7530864197530864,0.0
+residual_cnn,Residual CNN 1D,test,1,268802,60,0.3333333333333333,0.0,0.5,0.0,0.5,0.0,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.6958924946762701,0.0,0.76,0.0
+plain_cnn,Plain CNN 1D (No Skip Ablation),val,1,260162,18,0.3333333333333333,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,0.0,1.0,0.0,0.9148860398860401,0.0,0.8888888888888888,0.0
+plain_cnn,Plain CNN 1D (No Skip Ablation),test,1,260162,60,0.3333333333333333,0.0,0.5,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.5,0.0,1.0,0.0,0.8349942786571914,0.0,0.8722222222222222,0.0
+residual_cnn_jitter,Residual CNN 1D + Train Jitter (sigma=0.05),val,1,268802,18,0.3333333333333333,0.0,0.5,0.0,0.5,0.0,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.6936618936618937,0.0,0.7160493827160495,0.0
+residual_cnn_jitter,Residual CNN 1D + Train Jitter (sigma=0.05),test,1,268802,60,0.3333333333333333,0.0,0.5,0.0,0.5,0.0,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.7304703751214369,0.0,0.8166666666666667,0.0

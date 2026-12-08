@@ -1,0 +1,33 @@
+{
+  "raw_label_to_id": {
+    "-1": 0,
+    "1": 1
+  },
+  "id_to_raw_label": {
+    "0": -1,
+    "1": 1
+  },
+  "class_names": {
+    "0": "No Symptom (-1)",
+    "1": "Symptom Detected (1)"
+  },
+  "domain_convention": "FordA engine noise diagnosis (IEEE WCCI 2008 / TSML Archive). Raw label -1 (class_id=0) indicates symptom absent (Normal), and raw label 1 (class_id=1) indicates symptom present (Fault).",
+  "tsml_header_train": {
+    "problemName": "FordA",
+    "timeStamps": "false",
+    "missing": "false",
+    "univariate": "true",
+    "equalLength": "true",
+    "seriesLength": "500",
+    "classLabel": "true -1 1"
+  },
+  "tsml_header_test": {
+    "problemName": "FordA",
+    "timeStamps": "false",
+    "missing": "false",
+    "univariate": "true",
+    "equalLength": "true",
+    "seriesLength": "500",
+    "classLabel": "true -1 1"
+  }
+}
